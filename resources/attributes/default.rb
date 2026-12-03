@@ -1,5 +1,4 @@
 # Flags
-default['redborder-netflow2kafka']['registered'] = false
 
 # x2kafka netflow listener
 default['redborder-netflow2kafka']['port'] = 2055
