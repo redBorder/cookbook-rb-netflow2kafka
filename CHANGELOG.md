@@ -1,6 +1,14 @@
 cookbook-rb-netflow2kafka CHANGELOG
 ===============
 
+## 1.0.0
+
+  - Miguel Negrón
+    - [c38f9ff] Merge pull request #2 from redBorder/improvement/#27292_remove_consul
+  - manegron
+    - [c38f9ff] Merge pull request #2 from redBorder/improvement/#27292_remove_consul
+    - [3e6d15c] Remove consul dependencies
+
 ## 1.1.0
 
 
