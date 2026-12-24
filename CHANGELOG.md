@@ -1,6 +1,17 @@
 cookbook-rb-netflow2kafka CHANGELOG
 ===============
 
+## 1.0.1
+
+  - Miguel Negrón
+    - [011e742] Merge pull request #4 from redBorder/bugfix/optional_data_bag_item_decrypt
+    - [3d5d613] Merge pull request #3 from redBorder/improvement/optional_data_bag_items
+  - manegron
+    - [011e742] Merge pull request #4 from redBorder/bugfix/optional_data_bag_item_decrypt
+    - [da4d6e3] Decrypt optional data bag items inside optional_data_bag_item
+    - [3d5d613] Merge pull request #3 from redBorder/improvement/optional_data_bag_items
+    - [6ae5749] Load optional data bag items without misleading errors
+
 ## 1.0.0
 
   - Miguel Negrón
