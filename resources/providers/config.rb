@@ -73,11 +73,7 @@ action :add do
     end
 
     %w(macs protocols services networks vlans).each do |ob|
-      begin
-        ob_db = data_bag_item('rBglobal', ob)
-      rescue
-        ob_db = nil
-      end
+      ob_db = optional_data_bag_item('rBglobal', ob)
 
       objects = {}
 
