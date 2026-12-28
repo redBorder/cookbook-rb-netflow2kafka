@@ -1,6 +1,6 @@
 Name: cookbook-rb-netflow2kafka
 Version: %{__version}
-Release: %{__release}%{?dist}.1
+Release: %{__release}%{?dist}
 BuildArch: noarch
 Summary: cookbook to deploy redborder-netflow2kafka in redborder environments
 
