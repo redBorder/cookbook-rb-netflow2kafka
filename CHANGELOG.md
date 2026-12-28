@@ -1,6 +1,13 @@
 cookbook-rb-netflow2kafka CHANGELOG
 ===============
 
+## 1.0.2
+
+  - Miguel Negrón
+    - [eb43565] Merge pull request #5 from redBorder/feature/sbom
+  - manegron
+    - [eb43565] Generate the SBOM and the vulnerability report of each release
+
 ## 1.0.1
 
   - Miguel Negrón
