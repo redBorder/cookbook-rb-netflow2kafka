@@ -1,6 +1,13 @@
 cookbook-rb-netflow2kafka CHANGELOG
 ===============
 
+## 1.0.3
+
+  - Miguel Negrón
+    - [2ebebf8] Merge pull request #6 from redBorder/bugfix/rpm_release
+  - manegron
+    - [2ebebf8] Use the same RPM release as the other cookbooks
+
 ## 1.0.2
 
   - Miguel Negrón
