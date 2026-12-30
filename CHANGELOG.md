@@ -1,6 +1,13 @@
 cookbook-rb-netflow2kafka CHANGELOG
 ===============
 
+## 1.0.6
+
+  - Miguel Negrón
+    - [36b7810] Merge pull request #12 from redBorder/improvement/#28026_cookbook_sbom_deps
+  - manegron
+    - [a33d7ec] Add the cookbook dependencies and the installed packages to the SBOM
+
 ## 1.0.5
 
   - Miguel Negrón
